@@ -1,0 +1,13 @@
+# LVAD controller comparison — dependencies
+# Colab already ships numpy/pandas/scipy/matplotlib/ipython; the top three are
+# the ones it lacks. Versions are floors, not hard pins, to avoid fighting
+# Colab's preinstalled scientific stack. Pin exactly only if a reviewer asks
+# for a frozen environment.
+scikit-fuzzy>=0.4.2
+networkx>=2.8
+joblib>=1.2
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+matplotlib>=3.6
+ipython>=8.0
